@@ -93,10 +93,10 @@ Commento tecnico separato sulle incongruenze riscontrate nei documenti forniti, 
 ## 8. Link (aggiornati su indicazione dell'autore)
 
 - **Dove**: `Aurasaffi.pdf` («devono essere rispettati i link annessi»). Gli URL non erano estraibili dai PDF; l'autore li ha forniti con `Saffo_modifiche1.txt`.
-- **Link usati nella pagina** (controllati: tutti rispondono HTTP 200):
+- **Link usati nella pagina** (verificati; il link Studocu risponde 403 ai controlli automatici perché il sito blocca i bot: va aperto in un browser normale):
   - Antologia Palatina (9.506) → <https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:9.506/>
   - Repubblica → <https://it.wikipedia.org/wiki/Repubblica_(Platone)>
-  - libro X → <https://www.filosofico.net/Antologia_file/AntologiaP/PLATONE_%20LA_CRITICA%20DELL%20ARTE%20(R.htm> (URL trascritto esattamente come fornito, compresa la parentesi tonda non chiusa; il sito risponde correttamente)
+  - libro X → <https://www.studocu.com/it/document/universita-ca-foscari-venezia/estetica-i-a/2-platone-repubblica-x-mimesis/10893723> (sostituisce il precedente collegamento a filosofia.net, su indicazione dell'autore; `studocu.com` senza `www` reindirizza a `www.studocu.com`)
   - Isola di Lesbo → <https://share.google/IdrEbFabVhTzxHcdH>
   - Ereso → <https://share.google/VwNzZw9XGzvnlxvU2>
   - Mitilene → <https://share.google/jnSK9phmaOXDSoJjL> (collegato entrambe le volte in cui compare)
