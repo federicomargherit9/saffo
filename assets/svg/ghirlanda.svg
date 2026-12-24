@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Ghirlanda dorata di foglie e piccoli fiori">
+  <defs>
+    <linearGradient id="leafGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3d99c"/>
+      <stop offset=".55" stop-color="#d9b46d"/>
+      <stop offset="1" stop-color="#b98e48"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbecc6"/>
+      <stop offset="1" stop-color="#dcb872"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="74" fill="none" stroke="#c9a25b" stroke-width="1.4" stroke-opacity=".55"/>
+  <g>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafLight)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(0) translate(0 -74) rotate(34) scale(1.08)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(13.846153846153847) translate(0 -74) rotate(-40) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(27.692307692307693) translate(0 -74) rotate(46) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(41.53846153846154) translate(0 -74) rotate(-34) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(55.38461538461539) translate(0 -74) rotate(40) scale(1.08)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafLight)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(69.23076923076924) translate(0 -74) rotate(-46) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(83.07692307692308) translate(0 -74) rotate(34) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(96.92307692307692) translate(0 -74) rotate(-40) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(110.76923076923077) translate(0 -74) rotate(46) scale(1.08)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(124.61538461538461) translate(0 -74) rotate(-34) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafLight)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(138.46153846153848) translate(0 -74) rotate(40) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(152.3076923076923) translate(0 -74) rotate(-46) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(166.15384615384616) translate(0 -74) rotate(34) scale(1.08)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(180) translate(0 -74) rotate(-40) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(193.84615384615384) translate(0 -74) rotate(46) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafLight)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(207.69230769230768) translate(0 -74) rotate(-34) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(221.53846153846155) translate(0 -74) rotate(40) scale(1.08)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(235.3846153846154) translate(0 -74) rotate(-46) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(249.23076923076923) translate(0 -74) rotate(34) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(263.07692307692304) translate(0 -74) rotate(-40) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafLight)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(276.92307692307696) translate(0 -74) rotate(46) scale(1.08)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(290.7692307692308) translate(0 -74) rotate(-34) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(304.6153846153846) translate(0 -74) rotate(40) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(318.46153846153845) translate(0 -74) rotate(-46) scale(0.92)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafGold)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(332.3076923076923) translate(0 -74) rotate(34) scale(1.08)"/>
+      <path d="M0 0 C9 -8 24 -9 36 0 C24 8 9 8 0 0 Z" fill="url(#leafLight)" stroke="#8f6a32" stroke-width=".7" stroke-opacity=".55" transform="translate(120 120) rotate(346.1538461538462) translate(0 -74) rotate(-40) scale(0.92)"/>
+      <circle cx="179.0" cy="139.2" r="3.2" fill="#b8613f" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="156.4" cy="170.2" r="2.5" fill="#e6c684" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="120.0" cy="182.0" r="3.2" fill="#b8613f" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="83.6" cy="170.2" r="2.5" fill="#e6c684" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="61.0" cy="139.2" r="3.2" fill="#b8613f" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="61.0" cy="100.8" r="2.5" fill="#e6c684" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="83.6" cy="69.8" r="3.2" fill="#b8613f" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="120.0" cy="58.0" r="2.5" fill="#e6c684" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="156.4" cy="69.8" r="3.2" fill="#b8613f" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <circle cx="179.0" cy="100.8" r="2.5" fill="#e6c684" stroke="#7c5526" stroke-width=".5" stroke-opacity=".4"/>
+      <g transform="translate(175.2 175.2) rotate(0)"><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(0)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(288)"/><circle r="3" fill="#c9a25b"/><circle r="1.2" fill="#8f6a32"/></g>
+      <g transform="translate(64.8 175.2) rotate(37)"><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(0)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(288)"/><circle r="3" fill="#c9a25b"/><circle r="1.2" fill="#8f6a32"/></g>
+      <g transform="translate(64.8 64.8) rotate(74)"><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(0)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(288)"/><circle r="3" fill="#c9a25b"/><circle r="1.2" fill="#8f6a32"/></g>
+      <g transform="translate(175.2 64.8) rotate(21)"><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(0)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="3.6" ry="6.2" fill="#f6e9c8" stroke="#c9a25b" stroke-width=".6" transform="rotate(288)"/><circle r="3" fill="#c9a25b"/><circle r="1.2" fill="#8f6a32"/></g>
+  </g>
+</svg>

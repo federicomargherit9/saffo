@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 160" fill="none">
+  <defs>
+    <linearGradient id="lyG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d492"/>
+      <stop offset=".45" stop-color="#c79a52"/>
+      <stop offset=".75" stop-color="#a27433"/>
+      <stop offset="1" stop-color="#e2bd78"/>
+    </linearGradient>
+    <linearGradient id="lyF" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c79a52" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7b5220" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <!-- corpo / cassa armonica -->
+  <path d="M70 139C49 133 37 117 38.5 99.5C40 88 52 82 70 82C88 82 100 88 101.5 99.5C103 117 91 133 70 139Z" fill="url(#lyF)" stroke="url(#lyG)" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- bracci ricurvi -->
+  <path d="M30 46C13 55 7 78 18 97C26 112 40 124 53 132" stroke="url(#lyG)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M110 46C127 55 133 78 122 97C114 112 100 124 87 132" stroke="url(#lyG)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M40 58C31 72 33 90 47 108" stroke="url(#lyG)" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+  <path d="M100 58C109 72 107 90 93 108" stroke="url(#lyG)" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+  <!-- traverse -->
+  <path d="M27 46Q70 37 113 46" stroke="url(#lyG)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M44 71Q70 76 96 71" stroke="url(#lyG)" stroke-width="2" stroke-linecap="round"/>
+  <!-- corde -->
+  <g stroke="url(#lyG)" stroke-width="1.05" stroke-linecap="round" opacity=".95">
+    <path d="M46 46L52 118"/>
+    <path d="M54 44.5L58 120"/>
+    <path d="M62 43.4L64 121.5"/>
+    <path d="M70 43L70 122"/>
+    <path d="M78 43.4L76 121.5"/>
+    <path d="M86 44.5L82 120"/>
+    <path d="M94 46L88 118"/>
+  </g>
+  <!-- volute e piedino -->
+  <circle cx="29" cy="46" r="4.6" fill="#1a1026" stroke="url(#lyG)" stroke-width="2.2"/>
+  <circle cx="111" cy="46" r="4.6" fill="#1a1026" stroke="url(#lyG)" stroke-width="2.2"/>
+  <circle cx="29" cy="46" r="1.5" fill="url(#lyG)"/>
+  <circle cx="111" cy="46" r="1.5" fill="url(#lyG)"/>
+  <path d="M53 140H87" stroke="url(#lyG)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M60 146H80" stroke="url(#lyG)" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+  <circle cx="70" cy="104" r="2.2" fill="url(#lyG)" opacity=".9"/>
+</svg>

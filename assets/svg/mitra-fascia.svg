@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" fill="none">
+  <defs>
+    <linearGradient id="mfGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a6a36"/>
+      <stop offset=".45" stop-color="#efd190"/>
+      <stop offset=".75" stop-color="#c39a54"/>
+      <stop offset="1" stop-color="#f4e0aa"/>
+    </linearGradient>
+    <linearGradient id="mfBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d39a1"/>
+      <stop offset=".5" stop-color="#45206f"/>
+      <stop offset="1" stop-color="#2a1047"/>
+    </linearGradient>
+    <radialGradient id="mfMed" cx=".5" cy=".42" r=".65">
+      <stop offset="0" stop-color="#7c49b1"/>
+      <stop offset="1" stop-color="#341656"/>
+    </radialGradient>
+    <clipPath id="mfClip">
+      <path d="M36 40Q450 22 864 40Q878 61 864 82Q450 100 36 82Q22 61 36 40Z"/>
+    </clipPath>
+    <pattern id="mfZig" width="24" height="120" patternUnits="userSpaceOnUse">
+      <path d="M0 50L12 59L24 50" stroke="#e6c684" stroke-width="1" opacity=".55"/>
+      <path d="M0 72L12 63L24 72" stroke="#e6c684" stroke-width="1" opacity=".55"/>
+    </pattern>
+    <g id="mfVio">
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6"/>
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6" transform="rotate(288)"/>
+    </g>
+    <path id="mfSpark" d="M0 -9C1.2 -3 3 -1.2 9 0C3 1.2 1.2 3 0 9C-1.2 3 -3 1.2 -9 0C-3 -1.2 -1.2 -3 0 -9Z"/>
+  </defs>
+
+  <!-- brillii esterni -->
+  <g fill="url(#mfGold)">
+    <use href="#mfSpark" transform="translate(66 22) scale(.7)"/>
+    <use href="#mfSpark" transform="translate(836 24) scale(.8)"/>
+    <use href="#mfSpark" transform="translate(226 104) scale(.5)"/>
+    <use href="#mfSpark" transform="translate(692 106) scale(.55)"/>
+    <circle cx="140" cy="16" r="1.6"/>
+    <circle cx="758" cy="14" r="1.5"/>
+    <circle cx="420" cy="12" r="1.4"/>
+    <circle cx="486" cy="108" r="1.5"/>
+  </g>
+
+  <!-- fascia -->
+  <path d="M36 40Q450 22 864 40Q878 61 864 82Q450 100 36 82Q22 61 36 40Z" fill="url(#mfBody)"/>
+  <g clip-path="url(#mfClip)">
+    <rect x="20" y="20" width="860" height="80" fill="url(#mfZig)"/>
+    <path d="M38 46Q450 29 862 46" stroke="#e6c684" stroke-width="1.9"/>
+    <path d="M38 51Q450 34 862 51" stroke="#e6c684" stroke-width=".7" stroke-dasharray="2 5" opacity=".8"/>
+    <path d="M38 76Q450 94 862 76" stroke="#e6c684" stroke-width="1.9"/>
+    <path d="M38 71Q450 88 862 71" stroke="#e6c684" stroke-width="7" stroke-dasharray=".1 5" stroke-linecap="round" opacity=".0"/>
+
+    <!-- diamanti ricamati -->
+    <g stroke="#f3dfa8" stroke-width=".9">
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(92 61) rotate(45)" fill="#d9b8f2"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(142 61) rotate(45)" fill="#e6c684"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(192 61) rotate(45)" fill="#c9a25b"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(242 61) rotate(45)" fill="#d98862"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(292 61) rotate(45)" fill="#8ec5d6"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(342 61) rotate(45)" fill="#b28ae0"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(386 61) rotate(45)" fill="#e6c684"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(514 61) rotate(45)" fill="#e6c684"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(558 61) rotate(45)" fill="#b28ae0"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(608 61) rotate(45)" fill="#8ec5d6"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(658 61) rotate(45)" fill="#d98862"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(708 61) rotate(45)" fill="#c9a25b"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(758 61) rotate(45)" fill="#e6c684"/>
+      <rect x="-7.5" y="-7.5" width="15" height="15" transform="translate(808 61) rotate(45)" fill="#d9b8f2"/>
+    </g>
+    <g fill="#f8e7b6">
+      <circle cx="117" cy="61" r="2"/>
+      <circle cx="167" cy="61" r="2"/>
+      <circle cx="217" cy="61" r="2"/>
+      <circle cx="267" cy="61" r="2"/>
+      <circle cx="317" cy="61" r="2"/>
+      <circle cx="364" cy="61" r="2"/>
+      <circle cx="536" cy="61" r="2"/>
+      <circle cx="583" cy="61" r="2"/>
+      <circle cx="633" cy="61" r="2"/>
+      <circle cx="683" cy="61" r="2"/>
+      <circle cx="733" cy="61" r="2"/>
+      <circle cx="783" cy="61" r="2"/>
+    </g>
+  </g>
+  <path d="M36 40Q450 22 864 40Q878 61 864 82Q450 100 36 82Q22 61 36 40Z" stroke="url(#mfGold)" stroke-width="1.7"/>
+
+  <!-- medaglione centrale -->
+  <g transform="translate(450 61)">
+    <circle r="34" fill="#2a1047" stroke="url(#mfGold)" stroke-width="1.9"/>
+    <circle r="27.5" fill="url(#mfMed)" stroke="#e6c684" stroke-width="1"/>
+    <g fill="#d9b8f2" stroke="#e6c684" stroke-width=".5">
+      <use href="#mfVio" transform="rotate(0) scale(1.02)"/>
+      <use href="#mfVio" transform="rotate(45) scale(1.02)" fill="#e6c684"/>
+      <use href="#mfVio" transform="rotate(90) scale(1.02)"/>
+      <use href="#mfVio" transform="rotate(135) scale(1.02)" fill="#e6c684"/>
+      <use href="#mfVio" transform="rotate(180) scale(1.02)"/>
+      <use href="#mfVio" transform="rotate(225) scale(1.02)" fill="#e6c684"/>
+      <use href="#mfVio" transform="rotate(270) scale(1.02)"/>
+      <use href="#mfVio" transform="rotate(315) scale(1.02)" fill="#e6c684"/>
+    </g>
+    <circle r="7.5" fill="url(#mfGold)" stroke="#8a6a36" stroke-width="1"/>
+    <circle r="2.6" fill="#341656"/>
+  </g>
+
+  <!-- nappe ai lati -->
+  <g transform="translate(36 80)">
+    <path d="M0 0Q-8 12 -4 24" stroke="#e6c684" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-4" cy="25" r="3.4" fill="#e6c684" stroke="#8a6a36" stroke-width=".8"/>
+    <path d="M-9 29L-11 46M-4 29L-4 48M1 29L3 46" stroke="#d98862" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(864 80) scale(-1 1)">
+    <path d="M0 0Q-8 12 -4 24" stroke="#e6c684" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-4" cy="25" r="3.4" fill="#e6c684" stroke="#8a6a36" stroke-width=".8"/>
+    <path d="M-9 29L-11 46M-4 29L-4 48M1 29L3 46" stroke="#d98862" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" fill="none">
+  <defs>
+    <linearGradient id="fGold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6428"/>
+      <stop offset=".45" stop-color="#f0d492"/>
+      <stop offset=".72" stop-color="#c79a52"/>
+      <stop offset="1" stop-color="#f6e3b0"/>
+    </linearGradient>
+    <radialGradient id="fBloom1" cx=".5" cy=".62" r=".62">
+      <stop offset="0" stop-color="#fbeab8"/>
+      <stop offset=".55" stop-color="#e9c475"/>
+      <stop offset="1" stop-color="#b9883e"/>
+    </radialGradient>
+    <radialGradient id="fBloom2" cx=".5" cy=".62" r=".62">
+      <stop offset="0" stop-color="#f7d992"/>
+      <stop offset=".6" stop-color="#d2a459"/>
+      <stop offset="1" stop-color="#9c6f30"/>
+    </radialGradient>
+    <linearGradient id="fLeaf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6b5328"/>
+      <stop offset=".6" stop-color="#bf9d5c"/>
+      <stop offset="1" stop-color="#8d6d36"/>
+    </linearGradient>
+
+    <path id="fbp" d="M0 2C-20 -14 -19 -42 0 -56C19 -42 20 -14 0 2Z"/>
+    <g id="fbloom">
+      <g fill="url(#fBloom1)" stroke="#8a6229" stroke-width="1">
+        <g><use href="#fbp"/><path d="M0 -10V-42" stroke="#8a6229" stroke-width=".5" opacity=".45"/></g>
+        <g transform="rotate(51.4)"><use href="#fbp"/><path d="M0 -10V-42" stroke="#8a6229" stroke-width=".5" opacity=".45"/></g>
+        <g transform="rotate(102.8)"><use href="#fbp"/><path d="M0 -10V-42" stroke="#8a6229" stroke-width=".5" opacity=".45"/></g>
+        <g transform="rotate(154.2)"><use href="#fbp"/><path d="M0 -10V-42" stroke="#8a6229" stroke-width=".5" opacity=".45"/></g>
+        <g transform="rotate(205.6)"><use href="#fbp"/><path d="M0 -10V-42" stroke="#8a6229" stroke-width=".5" opacity=".45"/></g>
+        <g transform="rotate(257)"><use href="#fbp"/><path d="M0 -10V-42" stroke="#8a6229" stroke-width=".5" opacity=".45"/></g>
+        <g transform="rotate(308.4)"><use href="#fbp"/><path d="M0 -10V-42" stroke="#8a6229" stroke-width=".5" opacity=".45"/></g>
+      </g>
+      <g fill="url(#fBloom2)" stroke="#8a6229" stroke-width="1.2" transform="scale(.68) rotate(25)">
+        <use href="#fbp"/>
+        <use href="#fbp" transform="rotate(60)"/>
+        <use href="#fbp" transform="rotate(120)"/>
+        <use href="#fbp" transform="rotate(180)"/>
+        <use href="#fbp" transform="rotate(240)"/>
+        <use href="#fbp" transform="rotate(300)"/>
+      </g>
+      <circle r="10" fill="#f8de9c" stroke="#8a6229" stroke-width="1.1"/>
+      <path d="M0 0C6 -3 8 4 2 6C-5 8 -9 -2 -3 -7C5 -12 12 -4 8 4" stroke="#8a6229" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+
+    <g id="fleaf">
+      <path d="M0 0C16 -12 40 -12 56 0C39 11 16 11 0 0Z"/>
+      <path d="M6 0H46" stroke-width=".7" opacity=".55"/>
+    </g>
+
+    <g id="fbud">
+      <path d="M0 0C-9 -8 -10 -24 0 -36C10 -24 9 -8 0 0Z" fill="url(#fBloom1)" stroke="#8a6229" stroke-width=".9"/>
+      <path d="M0 0C9 -3 13 -12 12 -20C5 -18 2 -10 0 0Z" fill="url(#fLeaf)" stroke="#8a6229" stroke-width=".8"/>
+      <path d="M0 0C-9 -3 -13 -12 -12 -20C-5 -18 -2 -10 0 0Z" fill="url(#fLeaf)" stroke="#8a6229" stroke-width=".8"/>
+    </g>
+
+    <path id="fspark" d="M0 -10C1.3 -3.3 3.3 -1.3 10 0C3.3 1.3 1.3 3.3 0 10C-1.3 3.3 -3.3 1.3 -10 0C-3.3 -1.3 -1.3 -3.3 0 -10Z"/>
+  </defs>
+
+  <!-- cerchi ornamentali -->
+  <g stroke="url(#fGold)" fill="none">
+    <circle cx="240" cy="244" r="178" stroke-width="1" opacity=".42" stroke-dasharray="150 26 92 18"/>
+    <circle cx="240" cy="244" r="196" stroke-width=".8" opacity=".24" stroke-dasharray="4 12"/>
+  </g>
+  <g fill="url(#fGold)" opacity=".7">
+    <circle cx="240" cy="66" r="2.2"/>
+    <circle cx="418" cy="244" r="2"/>
+    <circle cx="62" cy="244" r="2"/>
+    <circle cx="315" cy="79" r="1.5"/>
+    <circle cx="165" cy="79" r="1.5"/>
+  </g>
+
+  <!-- steli -->
+  <g stroke="url(#fGold)" stroke-linecap="round" fill="none">
+    <path d="M240 528C226 456 248 396 232 318C226 290 228 264 232 240" stroke-width="2.2"/>
+    <path d="M240 528C268 464 294 432 306 398C318 368 324 348 326 328" stroke-width="1.9"/>
+    <path d="M238 528C206 476 170 442 148 408C136 390 132 374 132 356" stroke-width="1.9"/>
+    <path d="M326 356C356 318 374 278 392 240" stroke-width="1.3"/>
+    <path d="M132 384C112 344 96 308 88 274" stroke-width="1.3"/>
+  </g>
+
+  <!-- foglie -->
+  <g fill="url(#fLeaf)" stroke="#d9b672" stroke-width=".9">
+    <use href="#fleaf" transform="translate(228 482) rotate(-152) scale(.96)"/>
+    <use href="#fleaf" transform="translate(238 432) rotate(-20) scale(.88)"/>
+    <use href="#fleaf" transform="translate(226 372) rotate(-158) scale(.76)"/>
+    <use href="#fleaf" transform="translate(232 316) rotate(-24) scale(.64)"/>
+    <use href="#fleaf" transform="translate(304 426) rotate(-22) scale(.82)"/>
+    <use href="#fleaf" transform="translate(318 384) rotate(-152) scale(.68)"/>
+    <use href="#fleaf" transform="translate(168 456) rotate(202) scale(.84)"/>
+    <use href="#fleaf" transform="translate(148 416) rotate(162) scale(.7)"/>
+    <use href="#fleaf" transform="translate(118 340) rotate(190) scale(.62)"/>
+  </g>
+
+  <!-- boccioli -->
+  <use href="#fbud" transform="translate(392 240) rotate(18) scale(.82)"/>
+  <use href="#fbud" transform="translate(88 272) rotate(-20) scale(.76)"/>
+
+  <!-- fiori -->
+  <use href="#fbloom" transform="translate(232 238) rotate(8) scale(1.08)"/>
+  <use href="#fbloom" transform="translate(326 328) rotate(-18) scale(.76)"/>
+  <use href="#fbloom" transform="translate(132 356) rotate(24) scale(.66)"/>
+
+  <!-- scintille d'oro -->
+  <g fill="url(#fGold)">
+    <use href="#fspark" transform="translate(356 138) scale(1.15)"/>
+    <use href="#fspark" transform="translate(106 170) scale(.8)"/>
+    <use href="#fspark" transform="translate(414 332) scale(.7)"/>
+    <use href="#fspark" transform="translate(64 420) scale(.7)"/>
+    <use href="#fspark" transform="translate(212 88) scale(.55)"/>
+    <circle cx="390" cy="180" r="1.8"/>
+    <circle cx="82" cy="200" r="1.6"/>
+    <circle cx="446" cy="262" r="1.5"/>
+    <circle cx="52" cy="342" r="1.6"/>
+    <circle cx="296" cy="112" r="1.5"/>
+    <circle cx="150" cy="438" r="1.5"/>
+    <circle cx="420" cy="452" r="1.4"/>
+  </g>
+</svg>

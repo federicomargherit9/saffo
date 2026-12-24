@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saffo: la decima Musa</title>
+  <meta name="description" content="Saffo, la decima Musa: un'edizione digitale interattiva dei frammenti 132 e 98a-b Voigt, tra greco, traduzioni, note filologiche e un videopodcast.">
+  <meta name="theme-color" content="#140b24">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/gfsdidot-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ebgaramond-normal-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/gentiumplus-normal-400-greek.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#apertura">Vai al contenuto</a>
+
+  <!-- Motivo greco a meandro (pattern condivisi) -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="pat-meander-gold" width="32" height="14" patternUnits="userSpaceOnUse">
+        <path d="M2 11H26V3H10V8H19V6" fill="none" stroke="#c9a25b" stroke-width="1.6"/>
+      </pattern>
+      <pattern id="pat-meander-violet" width="32" height="14" patternUnits="userSpaceOnUse">
+        <path d="M2 11H26V3H10V8H19V6" fill="none" stroke="#5a2f86" stroke-width="1.6"/>
+      </pattern>
+    </defs>
+  </svg>
+
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progress-bar"></span></div>
+
+  <nav class="dot-nav" aria-label="Sezioni della pagina">
+    <a class="dot-nav__link" href="#apertura" aria-label="Apertura"><span class="dot-nav__label" aria-hidden="true">Apertura</span><span class="dot-nav__dot" aria-hidden="true"></span></a>
+    <a class="dot-nav__link" href="#chi-era" aria-label="Chi era Saffo"><span class="dot-nav__label" aria-hidden="true">Chi era Saffo</span><span class="dot-nav__dot" aria-hidden="true"></span></a>
+    <a class="dot-nav__link" href="#frammento-132" aria-label="Frammento 132 Voigt"><span class="dot-nav__label" aria-hidden="true">Fr. 132</span><span class="dot-nav__dot" aria-hidden="true"></span></a>
+    <a class="dot-nav__link" href="#frammento-98" aria-label="Frammento 98a-b Voigt"><span class="dot-nav__label" aria-hidden="true">Fr. 98a-b</span><span class="dot-nav__dot" aria-hidden="true"></span></a>
+    <a class="dot-nav__link" href="#videopodcast" aria-label="Videopodcast"><span class="dot-nav__label" aria-hidden="true">Videopodcast</span><span class="dot-nav__dot" aria-hidden="true"></span></a>
+    <a class="dot-nav__link" href="#saffoai" aria-label="SaffoAI"><span class="dot-nav__label" aria-hidden="true">SaffoAI</span><span class="dot-nav__dot" aria-hidden="true"></span></a>
+  </nav>
+
+  <main id="contenuto">
+
+    <!-- ============================ 1. APERTURA ============================ -->
+    <section id="apertura" class="hero" data-section aria-labelledby="hero-title">
+      <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <img class="hero__botanical hero__botanical--left" src="assets/svg/botanical-gold.svg" alt="" aria-hidden="true">
+      <img class="hero__botanical hero__botanical--right" src="assets/svg/botanical-gold.svg" alt="" aria-hidden="true">
+
+      <div class="hero__inner">
+        <div class="hero__top">
+          <span class="hero__edition">Frammenti 132 · 98a-b Voigt</span>
+          <svg class="meander hero__meander" aria-hidden="true"><rect width="100%" height="100%" fill="url(#pat-meander-gold)"/></svg>
+          <span class="hero__edition hero__edition--right">Edizione poetica digitale</span>
+        </div>
+
+        <div class="hero__center">
+          <p class="hero__eyebrow"><span class="hero__eyebrow-line" aria-hidden="true"></span>Antica Grecia · poesia e vita<span class="hero__eyebrow-line" aria-hidden="true"></span></p>
+
+          <div class="hero__title-wrap" id="hero-title-wrap">
+            <h1 class="hero__title" id="hero-title">
+              <button type="button" class="title-trigger" id="title-trigger" aria-expanded="false" aria-controls="epigram-note">
+                <span class="title-trigger__main">Saffo<span class="title-trigger__colon">:</span></span>
+                <span class="title-trigger__sub">La decima musa</span>
+              </button>
+            </h1>
+
+            <p class="hero__hint" aria-hidden="true"><span class="hero__hint-star">✧</span> Clicca sul titolo</p>
+
+            <aside class="postit" id="epigram-note" aria-hidden="true" aria-label="Epigramma della decima Musa" inert>
+              <span class="postit__tape" aria-hidden="true"></span>
+              <button type="button" class="postit__close" id="epigram-close" aria-label="Chiudi la nota"><span aria-hidden="true">×</span></button>
+              <p class="postit__kicker">Antologia Palatina 9.506</p>
+              <p class="postit__greek gk" id="epigram-greek" lang="grc"></p>
+              <p class="postit__italian" id="epigram-italian"></p>
+              <p class="postit__hint">Tocca una parola, in greco o in italiano, per evidenziare il corrispettivo.</p>
+            </aside>
+          </div>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__phil">
+            <p class="hero__phil-label">L'epiteto</p>
+            <p class="hero__phil-text">L'epiteto è tratto da un epigramma di soli 2 versi, tramandato sotto il nome di Platone nell'<a href="https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:9.506/" target="_blank" rel="noopener noreferrer">Antologia Palatina (9.506)</a>. Molti filologi moderni dubitano che l'epigramma sia davvero di Platone, considerando anche che in epoca ellenistica era molto comune attribuire epigrammi di autori minori a grandi nomi per darli prestigio. Interessante è il confronto con la <a href="https://it.wikipedia.org/wiki/Repubblica_(Platone)" target="_blank" rel="noopener noreferrer">Repubblica</a>, dove il filosofo critica l'arte mimetica e la poesia (<a href="https://www.filosofico.net/Antologia_file/AntologiaP/PLATONE_%20LA_CRITICA%20DELL%20ARTE%20(R.htm" target="_blank" rel="noopener noreferrer">libro X</a>).</p>
+          </div>
+
+          <button type="button" class="scroll-cue" id="scroll-cue" aria-label="Scorri fino alla sezione «Chi era Saffo?»">
+            <span class="scroll-cue__txt">Scorri</span>
+            <span class="scroll-cue__line" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 2. CHI ERA SAFFO ============================ -->
+    <section id="chi-era" class="bio" data-section aria-labelledby="chi-era-title">
+      <div class="meander-band" aria-hidden="true" data-reveal><svg class="meander meander--violet"><rect width="100%" height="100%" fill="url(#pat-meander-violet)"/></svg></div>
+
+      <div class="wrap bio__wrap">
+        <header class="section-head" data-reveal>
+          <p class="kicker kicker--terracotta"><span class="kicker__orn" aria-hidden="true">❖</span> La poetessa <span class="kicker__orn" aria-hidden="true">❖</span></p>
+          <h2 class="section-title" id="chi-era-title">Chi era <em>Saffo?</em></h2>
+          <img class="section-head__sprig" src="assets/svg/violet-sprig.svg" alt="" aria-hidden="true">
+        </header>
+
+        <div class="bio__card" data-reveal style="--d:140ms">
+          <span class="bio__corner bio__corner--tl" aria-hidden="true"></span>
+          <span class="bio__corner bio__corner--br" aria-hidden="true"></span>
+
+          <div class="bio__aside">
+            <div class="bio__medallion">
+              <svg class="bio__ring" viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width=".8" opacity=".55"/>
+                <circle cx="60" cy="60" r="51" fill="none" stroke="currentColor" stroke-width=".5" stroke-dasharray="1 5" stroke-linecap="round" opacity=".7"/>
+              </svg>
+              <img class="bio__lyre" src="assets/svg/lyre.svg" alt="" aria-hidden="true">
+            </div>
+            <p class="bio__greek gk" lang="grc">Σαπφώ</p>
+            <p class="bio__gloss">greco antico</p>
+            <p class="bio__greek bio__greek--alt gk" lang="grc">Ψάπφω</p>
+            <p class="bio__gloss">dialetto eolico</p>
+          </div>
+
+          <dl class="bio__list">
+            <div class="bio__row">
+              <dt>Chi era</dt>
+              <dd>Saffo (in greco antico: <span class="gk" lang="grc">Σαπφώ</span>; in dialetto eolico: <span class="gk" lang="grc">Ψάπφω</span>)</dd>
+            </div>
+            <div class="bio__row">
+              <dt>Epoca</dt>
+              <dd>Età arcaica (VII - VI secolo a.C.)</dd>
+            </div>
+            <div class="bio__row">
+              <dt>Vita</dt>
+              <dd>630/612 a.C. - 570 a.C. (circa 60 anni)</dd>
+            </div>
+            <div class="bio__row">
+              <dt>Luoghi</dt>
+              <dd><a class="place" href="https://share.google/IdrEbFabVhTzxHcdH" target="_blank" rel="noopener noreferrer">Isola di Lesbo</a> (<a class="place" href="https://share.google/VwNzZw9XGzvnlxvU2" target="_blank" rel="noopener noreferrer">Ereso</a>, <a class="place" href="https://share.google/jnSK9phmaOXDSoJjL" target="_blank" rel="noopener noreferrer">Mitilene</a>), forse <a class="place" href="https://share.google/CQVOXDewKiVkJlYjA" target="_blank" rel="noopener noreferrer">Sicilia</a> (tra 604 e 595 a.C. esilio a causa di lotte politiche a <a class="place" href="https://share.google/jnSK9phmaOXDSoJjL" target="_blank" rel="noopener noreferrer">Mitilene</a>)</dd>
+            </div>
+            <div class="bio__row">
+              <dt>Attività</dt>
+              <dd>Poetessa e guida del tiaso</dd>
+            </div>
+            <div class="bio__row">
+              <dt>Genere letterario</dt>
+              <dd>Lirica monodica</dd>
+            </div>
+            <div class="bio__row">
+              <dt>Lingua e metrica</dt>
+              <dd>Dialetto eolico; strofa saffica</dd>
+            </div>
+            <div class="bio__row">
+              <dt>Opere</dt>
+              <dd>Raccolte dai filologi alessandrini in 9 libri (odi, epitalami, inni); ci restano solo un'ode completa (Inno ad Afrodite) e numerosi frammenti</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 3. FRAMMENTO 132 ============================ -->
+    <section id="frammento-132" class="frag frag--132" data-section aria-labelledby="fr132-title">
+      <span class="frag__ghost" aria-hidden="true" data-reveal style="--d:140ms">132</span>
+      <div class="wrap">
+        <header class="frag__head" data-reveal>
+          <span class="frag__rule" aria-hidden="true"></span>
+          <p class="frag__ref">Pagina 505 — T8.3</p>
+          <h2 class="frag__title" id="fr132-title">
+            <span class="frag__label">Frammento 132 Voigt</span>
+            <span class="frag__sub">Orgoglio di madre</span>
+          </h2>
+        </header>
+
+        <div class="frag__grid">
+          <div class="frag__context">
+            <div class="metro" data-reveal style="--d:60ms">
+              <span class="metro__label">Metro</span>
+              <p class="metro__text">I vv. 1 e 3 sono formati da un dimetro trocaico e da un dimetro giambico catalettico; incerta la scansione del v. 2</p>
+            </div>
+
+            <div class="context" data-reveal style="--d:140ms">
+              <p>Il frammento 132 Voigt esprime la profonda tenerezza materna di Saffo per la figlia Cleide, tradizionalmente identificata dalle fonti antiche (come il Papiro di Ossirinco 1800 e la Suda) con la primogenita a cui la poetessa dette il nome della propria madre (superando l'ipotesi filologica che vi vedeva una giovane allieva del tiaso, smentita dal fr. 98 Voigt). La bellezza della fanciulla è paragonata ai "fiori d'oro" (<span class="gk" lang="grc">χρυσίοισιν ἀνθέμοισιν</span>) con un'<button type="button" class="notelink" data-note-ref="c1">immagine sinestesica</button> che fonde colore e luce, introducendo poi un confronto, <button type="button" class="notelink" data-note-ref="c2">priamel</button>, che pone l'affetto per la figlia al di sopra di ogni ricchezza: l'io lirico dichiara infatti di non voler barattare la propria bambina né con l'intera Lidia (regno che sotto la dinastia dei Mermnadi incarnava l'apice del lusso e dell'opulenza nel mondo greco) né con la terra "amabile" (<span class="gk" lang="grc">ἐράνναν</span>), la cui lacuna finale è stata ipoteticamente integrata dagli studiosi con toponimi come Sardi o la stessa isola natia di Lesbo.</p>
+            </div>
+          </div>
+
+          <figure class="frag__art" data-reveal style="--d:200ms">
+            <div class="frag__art-frame">
+              <img class="frag__art-img frag__art-img--sway" src="assets/svg/fiori-oro.svg" alt="Illustrazione di fiori d'oro stilizzati: tre corolle dorate su steli sottili con foglie." width="480" height="540">
+            </div>
+            <figcaption>
+              <span class="gk" lang="grc">χρυσίοισιν ἀνθέμοισιν</span>
+              <span class="frag__art-it">fiori d'oro</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="edition" id="edition-132" data-reveal>
+          <div class="edition__top">
+            <span class="edition__id">Fr. 132 Voigt</span>
+            <span class="edition__tag">Edizione interattiva</span>
+          </div>
+
+          <div class="edition__cols">
+            <div class="edition__col edition__col--greek">
+              <h3 class="edition__col-title">Testo greco</h3>
+              <div class="greek-text" data-greek lang="grc"></div>
+            </div>
+            <div class="edition__col edition__col--literal">
+              <h3 class="edition__col-title">Nostra traduzione <span>letterale</span></h3>
+              <div class="trans trans--literal" data-literal></div>
+            </div>
+            <div class="edition__col edition__col--book">
+              <h3 class="edition__col-title">Traduzione del libro</h3>
+              <p class="trans trans--book" data-book></p>
+            </div>
+          </div>
+
+          <div class="edition__foot">
+            <p class="gloss" data-gloss aria-live="polite">Seleziona una parola, in greco o in italiano, per illuminare il corrispettivo.</p>
+            <p class="edition__legend"><span class="note-ico" aria-hidden="true">✳</span> termine o numero di verso con nota filologica</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transizione illustrativa tra Frammento 132 e Frammento 98a-b:
+         i fiori d'oro si dissolvono in pochi petali che formano una ghirlanda
+         sul confine tra i due fondi. Usata solo qui. -->
+    <div class="frag-shift" id="frag-shift" aria-hidden="true">
+      <div class="frag-shift__stage">
+        <img class="frag-shift__flowers" src="assets/svg/fiori-oro.svg" alt="" width="480" height="540">
+        <span class="frag-shift__petal" style="--tx:-56px;--ty:-46px;--rot:-70deg;--pd:0ms"></span>
+        <span class="frag-shift__petal" style="--tx:8px;--ty:-72px;--rot:24deg;--pd:60ms"></span>
+        <span class="frag-shift__petal" style="--tx:64px;--ty:-34px;--rot:85deg;--pd:30ms"></span>
+        <span class="frag-shift__petal" style="--tx:62px;--ty:36px;--rot:-40deg;--pd:90ms"></span>
+        <span class="frag-shift__petal" style="--tx:2px;--ty:72px;--rot:60deg;--pd:20ms"></span>
+        <span class="frag-shift__petal" style="--tx:-64px;--ty:32px;--rot:-15deg;--pd:70ms"></span>
+        <span class="frag-shift__petal" style="--tx:-34px;--ty:-66px;--rot:110deg;--pd:50ms"></span>
+        <img class="frag-shift__wreath" src="assets/svg/ghirlanda.svg" alt="" width="240" height="240">
+      </div>
+    </div>
+
+    <!-- ============================ 4. FRAMMENTO 98a-b ============================ -->
+    <section id="frammento-98" class="frag frag--98" data-section aria-labelledby="fr98-title">
+      <span class="frag__ghost" aria-hidden="true" data-reveal style="--d:160ms">98</span>
+      <div class="wrap">
+        <header class="frag__head">
+          <p class="frag__ref" data-reveal>Pagina 505 — T8.4</p>
+          <h2 class="frag__title" id="fr98-title" data-reveal style="--d:80ms">
+            <span class="frag__label">Frammento 98a-b Voigt</span>
+            <span class="frag__sub">La moda antica</span>
+          </h2>
+        </header>
+
+        <div class="frag__grid frag__grid--reverse">
+          <div class="frag__context">
+            <div class="metro" data-reveal style="--d:60ms">
+              <span class="metro__label">Metro</span>
+              <p class="metro__text">Strofe di tre versi di cui i primi due gliconei e il terzo un cretico (— ∪ —) e un gliconeo (qui resi con alternanza di endecasillabi e settenari)</p>
+            </div>
+
+            <div class="context" data-reveal style="--d:140ms">
+              <p>Il frammento 98 Voigt intesse un affettuoso quadro familiare che mette a confronto tre generazioni di donne: la madre di Saffo (anch'essa di nome Cleide), Saffo stessa e la giovane figlia Cleide. Il contesto è quello dei cambiamenti del costume e delle tensioni politico-sociali a Lesbo tra il VII e il VI secolo a.C. Rispondendo al desiderio della figlia di avere una mitra (<span class="gk" lang="grc">μιτράνιαν</span>), una raffinata fascia o copricapo di stoffa ricamata d'importazione orientale proveniente da Sardi (capitale della Lidia), la poetessa ricorda l'insegnamento di sua madre: ai suoi tempi, alle fanciulle brune bastava un semplice nastro di porpora, mentre per quelle dai capelli biondi “come la fiamma di una torcia” era sufficiente una corona di fiori freschi. Impossibilitata a procurarsi l'oggetto di lusso desiderato, Saffo sposta l'attenzione sul piano politico con un'allusione polemica al “Mitilenese” (identificato quasi unanimemente con l'<button type="button" class="notelink" data-note-ref="c3">esimnete</button> Pittaco, avversario dell'aristocrazia locale): a causa delle sue leggi suntuarie che limitavano l'ostentazione del lusso e del clima di faide interne che costrinse le famiglie nobili all'esilio (come i Cleanattidi e la stessa famiglia di Saffo), l'importazione e il possesso di tali merci preziose erano infatti diventati impossibili.</p>
+            </div>
+          </div>
+
+          <figure class="frag__art" data-reveal style="--d:200ms">
+            <div class="frag__art-frame frag__art-frame--light">
+              <img class="frag__art-img" src="assets/svg/mitra-sardi.svg" alt="Illustrazione della mitra ricamata di Sardi: una fascia di stoffa ornata di motivi viola, azzurri, terracotta e oro, con ghirlanda di fiori, nastro purpureo e una fiamma dorata." width="520" height="560">
+            </div>
+            <figcaption>La mitra ricamata <span class="frag__art-sep" aria-hidden="true">·</span> il nastro purpureo <span class="frag__art-sep" aria-hidden="true">·</span> la ghirlanda di fiori</figcaption>
+          </figure>
+        </div>
+
+        <div class="edition edition--98" id="edition-98" data-reveal>
+          <div class="edition__top">
+            <span class="edition__id">Fr. 98a-b Voigt</span>
+            <span class="edition__tag">Edizione interattiva</span>
+          </div>
+
+          <div class="edition__cols">
+            <div class="edition__col edition__col--greek">
+              <h3 class="edition__col-title">Testo greco</h3>
+              <div class="greek-text" data-greek lang="grc"></div>
+            </div>
+            <div class="edition__col edition__col--literal">
+              <h3 class="edition__col-title">Nostra traduzione <span>letterale</span></h3>
+              <div class="trans trans--literal" data-literal></div>
+            </div>
+            <div class="edition__col edition__col--book">
+              <h3 class="edition__col-title">Traduzione del libro</h3>
+              <p class="trans trans--book" data-book></p>
+            </div>
+          </div>
+
+          <div class="edition__foot">
+            <p class="gloss" data-gloss aria-live="polite">Seleziona una parola, in greco o in italiano, per illuminare il corrispettivo.</p>
+            <p class="edition__legend"><span class="note-ico" aria-hidden="true">✳</span> termine o numero di verso con nota filologica</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 5. RACCORDO ============================ -->
+    <section id="raccordo" class="raccord" aria-labelledby="raccord-title">
+      <div class="wrap raccord__wrap">
+        <p class="raccord__text" data-reveal>Abbiamo letto le parole di Saffo, osservato le immagini che le animano e cercato di ricostruirne il significato. Ma dietro questi pochi versi si nasconde molto più di quanto una semplice traduzione possa rivelare: storie, legami familiari, usanze e persino intrighi politici.</p>
+
+        <div class="raccord__band" data-reveal style="--d:120ms" aria-hidden="true">
+          <img src="assets/svg/mitra-fascia.svg" alt="" width="900" height="120">
+        </div>
+
+        <h2 class="raccord__question" id="raccord-title" data-reveal style="--d:180ms">E se una semplice fascia per capelli potesse raccontarci tutto questo?</h2>
+
+        <p class="raccord__cta" data-reveal style="--d:240ms">Scopritelo nel videopodcast che segue.</p>
+
+        <a class="btn-gold" href="#videopodcast" data-reveal style="--d:300ms">
+          <span>Guarda il videopodcast</span>
+          <svg class="btn-gold__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================ 6. VIDEO PODCAST + SAFFOAI ============================ -->
+    <section id="videopodcast" class="cinema" data-section aria-labelledby="video-title">
+      <div class="cinema__sky" aria-hidden="true"></div>
+      <img class="cinema__flower cinema__flower--l" src="assets/svg/botanical-gold.svg" alt="" aria-hidden="true">
+      <img class="cinema__flower cinema__flower--r" src="assets/svg/botanical-gold.svg" alt="" aria-hidden="true">
+
+      <div class="wrap cinema__wrap">
+        <header class="cinema__head" data-reveal>
+          <p class="cinema__kicker"><span class="cinema__rule" aria-hidden="true"></span>Sala di proiezione<span class="cinema__rule" aria-hidden="true"></span></p>
+          <h2 class="cinema__title" id="video-title">Il videopodcast</h2>
+        </header>
+
+        <div class="cinema__stage" data-reveal style="--d:120ms">
+          <div class="cinema__pediment" aria-hidden="true">
+            <span class="cinema__pediment-line"></span>
+            <img class="cinema__crest" src="assets/svg/lyre.svg" alt="">
+            <span class="cinema__pediment-line"></span>
+          </div>
+
+          <div class="cinema__frame" id="video-frame">
+            <div class="cinema__slot" id="video-slot">
+              <div class="video-placeholder" id="video-placeholder">
+                <span class="video-placeholder__star" aria-hidden="true">✧</span>
+                <p class="video-placeholder__title">Il videopodcast non è ancora disponibile</p>
+                <p class="video-placeholder__text">Per attivarlo, inserisci il file o il collegamento definitivo in <code>js/config.js</code>, alla voce <code>video.src</code> (oppure <code>video.embedUrl</code>).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cinema__tools">
+            <span class="cinema__tools-note">Il video si apre nella cornice; puoi tornare alla pagina in qualsiasi momento.</span>
+            <button class="video-fs" id="video-fullscreen" type="button" aria-pressed="false" hidden>
+              <span class="video-fs__ico" aria-hidden="true">⛶</span><span class="video-fs__label">Schermo intero</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- SaffoAI -->
+        <div class="saffoai" id="saffoai" aria-labelledby="saffoai-btn">
+          <div class="saffoai__orn" aria-hidden="true" data-reveal>
+            <span class="saffoai__orn-line"></span>
+            <span class="saffoai__orn-gem">✦</span>
+            <span class="saffoai__orn-line"></span>
+          </div>
+          <button type="button" class="saffoai__btn" id="saffoai-btn" aria-expanded="false" aria-controls="saffoai-panel">
+            <span class="saffoai__star" aria-hidden="true"><img src="assets/svg/saffoai-star.svg" alt="" width="64" height="64"></span>
+            <span class="saffoai__label">Fai fare a <strong>SaffoAI</strong> un riassunto del videopodcast</span>
+          </button>
+
+          <div class="saffoai__panel" id="saffoai-panel" role="region" aria-labelledby="saffoai-title" hidden>
+            <header class="saffoai__head">
+              <span class="saffoai__mini-star" aria-hidden="true">✦</span>
+              <h3 class="saffoai__title" id="saffoai-title">SaffoAI</h3>
+              <span class="saffoai__status" id="saffoai-status" aria-live="polite"></span>
+            </header>
+            <div class="saffoai__progress" aria-hidden="true"><span id="saffoai-progress"></span></div>
+            <p class="saffoai__output-wrap">
+              <span class="saffoai__output" id="saffoai-output"></span><span class="saffoai__caret" id="saffoai-caret" aria-hidden="true" hidden></span>
+            </p>
+            <footer class="saffoai__foot">
+              <button type="button" class="saffoai__copy" id="saffoai-copy" hidden><span class="copy-ico" aria-hidden="true">⧉</span><span>Copia riassunto</span></button>
+              <span class="saffoai__note">Riassunto generato da SaffoAI</span>
+            </footer>
+          </div>
+          <p class="sr-only" id="saffoai-live" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__wrap">
+      <img class="footer__star" src="assets/svg/saffoai-star.svg" alt="" aria-hidden="true" width="40" height="40">
+      <p class="footer__brand">Saffo <span>·</span> La decima Musa</p>
+      <p class="footer__meta">Frammenti 132 e 98a-b Voigt <span>·</span> Pagine 505–506</p>
+      <p class="footer__credits">Realizzato con amore da Federico, Greta e Cinzia. Nessun neurone è stato maltrattato durante la realizzazione di questo elaborato. 6/7.01.2027</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/data/epigram.js" defer></script>
+  <script src="js/data/fragment132.js" defer></script>
+  <script src="js/data/fragment98.js" defer></script>
+  <script src="js/ui/notes.js" defer></script>
+  <script src="js/ui/interlinear.js" defer></script>
+  <script src="js/ui/epigram.js" defer></script>
+  <script src="js/ui/petals.js" defer></script>
+  <script src="js/ui/video.js" defer></script>
+  <script src="js/ui/saffoai.js" defer></script>
+  <script src="js/ui/reveal.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

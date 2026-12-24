@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" fill="none">
+  <defs>
+    <linearGradient id="bGold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6428"/>
+      <stop offset=".42" stop-color="#e9cc8c"/>
+      <stop offset=".7" stop-color="#c79a52"/>
+      <stop offset="1" stop-color="#f3dca2"/>
+    </linearGradient>
+    <linearGradient id="bRose1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a35582"/>
+      <stop offset="1" stop-color="#653054"/>
+    </linearGradient>
+    <linearGradient id="bRose2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c475a2"/>
+      <stop offset="1" stop-color="#86406b"/>
+    </linearGradient>
+    <linearGradient id="bLeaf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5a3d76"/>
+      <stop offset="1" stop-color="#8f6caa"/>
+    </linearGradient>
+    <linearGradient id="bViolet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6d1f5"/>
+      <stop offset="1" stop-color="#9a73c8"/>
+    </linearGradient>
+
+    <path id="bp" d="M0 4C-27 -2 -31 -30 -6 -43C-2 -45 2 -45 6 -43C31 -30 27 -2 0 4Z"/>
+    <g id="rose">
+      <g fill="url(#bRose1)" stroke="url(#bGold)" stroke-width="1.1">
+        <use href="#bp"/>
+        <use href="#bp" transform="rotate(72)"/>
+        <use href="#bp" transform="rotate(144)"/>
+        <use href="#bp" transform="rotate(216)"/>
+        <use href="#bp" transform="rotate(288)"/>
+      </g>
+      <g fill="url(#bRose2)" stroke="url(#bGold)" stroke-width="1.5" transform="scale(.66) rotate(36)">
+        <use href="#bp"/>
+        <use href="#bp" transform="rotate(72)"/>
+        <use href="#bp" transform="rotate(144)"/>
+        <use href="#bp" transform="rotate(216)"/>
+        <use href="#bp" transform="rotate(288)"/>
+      </g>
+      <circle r="10.5" fill="#4b2246" stroke="url(#bGold)" stroke-width="1.1"/>
+      <path d="M0 0C6 -3 8 4 2 6C-5 8 -9 -2 -3 -7C5 -12 13 -4 9 4" stroke="url(#bGold)" stroke-width="1.25" stroke-linecap="round"/>
+    </g>
+
+    <g id="leaf">
+      <path d="M0 0C14 -11 34 -11 48 0C33 10 14 10 0 0Z"/>
+      <path d="M6 0H40" stroke-width=".7" opacity=".6"/>
+    </g>
+
+    <g id="vio">
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6"/>
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-11" rx="6.4" ry="10.6" transform="rotate(288)"/>
+      <circle r="3.4" fill="#eccf8a"/>
+    </g>
+
+    <g id="bud">
+      <path d="M0 0C-8 -8 -9 -22 0 -32C9 -22 8 -8 0 0Z" fill="url(#bRose2)" stroke="url(#bGold)" stroke-width="1"/>
+      <path d="M0 0C-10 -2 -14 -10 -14 -16C-6 -16 -2 -10 0 0Z" fill="url(#bLeaf)" stroke="url(#bGold)" stroke-width=".9"/>
+      <path d="M0 0C10 -2 14 -10 14 -16C6 -16 2 -10 0 0Z" fill="url(#bLeaf)" stroke="url(#bGold)" stroke-width=".9"/>
+    </g>
+
+    <path id="spark" d="M0 -9C1.2 -3 3 -1.2 9 0C3 1.2 1.2 3 0 9C-1.2 3 -3 1.2 -9 0C-3 -1.2 -1.2 -3 0 -9Z"/>
+  </defs>
+
+  <!-- steli -->
+  <g stroke="url(#bGold)" stroke-linecap="round">
+    <path d="M46 560C74 470 62 386 108 306C140 250 148 190 206 128" stroke-width="2"/>
+    <path d="M92 356C146 352 196 322 244 282" stroke-width="1.5"/>
+    <path d="M168 214C186 200 208 194 232 190" stroke-width="1.1"/>
+    <path d="M252 282C270 272 290 268 308 266" stroke-width="1.1"/>
+    <path d="M118 292C102 300 92 314 86 330" stroke-width="1.1"/>
+    <path d="M306 300C314 306 322 316 326 328" stroke-width="1.1"/>
+  </g>
+
+  <!-- foglie -->
+  <g fill="url(#bLeaf)" stroke="url(#bGold)" stroke-width="1">
+    <use href="#leaf" transform="translate(68 466) rotate(-150) scale(.92)"/>
+    <use href="#leaf" transform="translate(66 398) rotate(-18) scale(.95)"/>
+    <use href="#leaf" transform="translate(104 306) rotate(-150) scale(.8)"/>
+    <use href="#leaf" transform="translate(126 250) rotate(-24) scale(.76)"/>
+    <use href="#leaf" transform="translate(166 196) rotate(-162) scale(.62)"/>
+    <use href="#leaf" transform="translate(196 144) rotate(-42) scale(.54)"/>
+    <use href="#leaf" transform="translate(126 352) rotate(-46) scale(.72)"/>
+    <use href="#leaf" transform="translate(178 324) rotate(-64) scale(.64)"/>
+    <use href="#leaf" transform="translate(222 298) rotate(-84) scale(.52)"/>
+    <use href="#leaf" transform="translate(154 342) rotate(18) scale(.62)"/>
+  </g>
+
+  <!-- spine e boccioli -->
+  <use href="#bud" transform="translate(118 286) rotate(18) scale(.8)"/>
+  <use href="#bud" transform="translate(334 302) rotate(160) scale(.72)"/>
+
+  <!-- rose -->
+  <use href="#rose" transform="translate(238 116) rotate(14) scale(1.14)"/>
+  <use href="#rose" transform="translate(280 266) rotate(-28) scale(.66)"/>
+
+  <!-- violette -->
+  <g fill="url(#bViolet)" stroke="url(#bGold)" stroke-width=".9">
+    <use href="#vio" transform="translate(168 212) rotate(-12) scale(.9)"/>
+    <use href="#vio" transform="translate(88 330) rotate(8) scale(.78)"/>
+    <use href="#vio" transform="translate(310 214) rotate(14) scale(.82)"/>
+    <use href="#vio" transform="translate(310 264) rotate(-10) scale(.68)"/>
+    <use href="#vio" transform="translate(254 190) rotate(6) scale(.62)"/>
+  </g>
+
+  <!-- scintille e punti d'oro -->
+  <g fill="url(#bGold)">
+    <use href="#spark" transform="translate(338 122) scale(.9)"/>
+    <use href="#spark" transform="translate(370 204) scale(.55)"/>
+    <use href="#spark" transform="translate(66 244) scale(.6)"/>
+    <use href="#spark" transform="translate(356 372) scale(.5)"/>
+    <circle cx="318" cy="164" r="1.6"/>
+    <circle cx="392" cy="266" r="1.4"/>
+    <circle cx="146" cy="164" r="1.5"/>
+    <circle cx="96" cy="282" r="1.4"/>
+    <circle cx="230" cy="72" r="1.5"/>
+    <circle cx="58" cy="352" r="1.3"/>
+  </g>
+</svg>

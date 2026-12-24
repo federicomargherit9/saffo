@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="stA" x1="32" y1="2" x2="32" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff0c2"/>
+      <stop offset=".42" stop-color="#efc775"/>
+      <stop offset="1" stop-color="#b98fe6"/>
+    </linearGradient>
+    <linearGradient id="stB" x1="10" y1="12" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f9e0a4"/>
+      <stop offset="1" stop-color="#d9b4f2"/>
+    </linearGradient>
+    <radialGradient id="stGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f4d58f" stop-opacity=".75"/>
+      <stop offset=".6" stop-color="#c79cf0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#c79cf0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="url(#stGlow)"/>
+  <!-- stella principale a quattro punte, con petalo di viola al centro -->
+  <path d="M32 3C35 19.5 39.5 25.2 56 32C39.5 38.8 35 44.5 32 61C29 44.5 24.5 38.8 8 32C24.5 25.2 29 19.5 32 3Z" fill="url(#stA)" stroke="#fff4d6" stroke-width=".7" stroke-linejoin="round"/>
+  <path d="M32 14C33.6 23.6 36.6 27.8 45 32C36.6 36.2 33.6 40.4 32 50C30.4 40.4 27.4 36.2 19 32C27.4 27.8 30.4 23.6 32 14Z" fill="#fff8e6" fill-opacity=".55"/>
+  <!-- piccolo fiore-viola nel cuore -->
+  <g transform="translate(32 32)">
+    <circle r="4.6" fill="#6b45a3"/>
+    <circle r="4.6" fill="none" stroke="#f6dfa6" stroke-width=".8"/>
+    <circle r="1.5" fill="#f8e7b6"/>
+  </g>
+  <!-- scintille compagne -->
+  <path d="M54 8C54.6 12 56.2 13.5 60 14.2C56.2 14.9 54.6 16.4 54 20.4C53.4 16.4 51.8 14.9 48 14.2C51.8 13.5 53.4 12 54 8Z" fill="url(#stB)"/>
+  <path d="M10 43C10.5 46.2 11.7 47.4 14.8 48C11.7 48.6 10.5 49.8 10 53C9.5 49.8 8.3 48.6 5.2 48C8.3 47.4 9.5 46.2 10 43Z" fill="url(#stB)" opacity=".9"/>
+  <circle cx="52.5" cy="53.5" r="1.5" fill="#e9c67f"/>
+  <circle cx="13" cy="20" r="1.1" fill="#d9b8f2"/>
+</svg>
